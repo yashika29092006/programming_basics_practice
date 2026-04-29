@@ -1,0 +1,19 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+}
+body{
+    background-color: rgb(156, 187, 176);
+}
+
+.card{
+    background-color: beige;
+    color:black;
+    border:3px solid black;
+}
+.image{
+    width:180px;
+    height: 150px;
+}
+

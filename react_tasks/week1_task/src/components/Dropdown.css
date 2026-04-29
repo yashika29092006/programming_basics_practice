@@ -1,0 +1,27 @@
+.box {
+    border: 2px solid black;
+    width: 300px;
+    padding: 15px;
+    /* border-radius: 50px; */
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.select {
+    color:black;
+}
+
+.list {
+    border: 2px solid black;
+    width: 150px;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.list p {
+    color:black;
+    cursor: pointer;
+    font-size: 20px;
+}

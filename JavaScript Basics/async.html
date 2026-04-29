@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promises and Async/Await Example</title>
+</head>
+<body>
+
+  <h1>Fetching Data with Promises</h1>
+  <button onclick="fetchData()">Fetch Data</button>
+  <p id="output"></p>
+
+  <script>
+    function fetchData() {
+      const output = document.getElementById('output');
+      output.textContent = "Fetching data...";
+
+      // Simulate a chain of promises
+      new Promise((resolve) => {
+        setTimeout(() => resolve("Step 1: Data Fetched"), 1000);
+      })
+        .then((result) => {
+          output.textContent = result;
+          return new Promise((resolve) => {
+            setTimeout(() => resolve("Step 2: Data Processed"), 1000);
+          });
+        })
+        .then((result) => {
+          output.textContent = result;
+          return new Promise((resolve, reject) => {
+            setTimeout(() => reject(new Error("Step 3 failed")), 1000);
+          });
+        })
+        .then((result) => {
+          output.textContent = result;
+        })
+        .catch((error) => {
+          output.textContent = "Error: " + error.message;
+        });
+    }
+  </script>
+
+</body>
+</html>

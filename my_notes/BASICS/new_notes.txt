@@ -1,0 +1,5 @@
+TECH
+OS Means interface btw user and device
+cmd prmt>cmds
+dir,clsmkdir,cd->change dir,mkdirecho,exit
+to create empty file in the cmd prmt

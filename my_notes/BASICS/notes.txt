@@ -1,0 +1,24 @@
+TECH
+OS Means interface btw user and device
+cmd prmt>cmds
+dir,clsmkdir,cd->change dir,mkdirecho,exit
+to create empty file in the cmd prmt
+15/07/25
+1.internet basics
+2. balance CLI cmds
+3.Python Installation (to check)
+*web client
+*web server
+*browser
+*dns
+*ip addresss
+*domain naming
+*domain providers
+task
+1.how the browser works?
+16/07/25
+user interface -ui->browser engine->render engine(blue print means layout)
+1.html dom 2.css object model 3.paint 4.js
+web development
+1.html 2.css 3.js
+

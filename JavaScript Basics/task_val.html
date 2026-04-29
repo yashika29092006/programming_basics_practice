@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task-MAnager</title>
+    <h1>Task-2</h1>
+    <style>
+        h2{
+            text-align: center;
+        }
+        form{
+            margin:auto;
+            width:200px;
+        }
+        button{
+            padding:10px;
+            background-color: rgb(141, 199, 141);
+            border-radius: 5px;
+            border:None;
+            cursor: pointer;
+            width:70px;
+        }
+        input{
+            padding :5px;
+            width:200px;
+            background-color:aliceblue;
+        }
+        span{
+            color:red;
+            font-size:10px;
+        }
+        header{
+            text-align: center;
+            color:white;
+            background-color: black;
+        }
+        body{
+            background-color: antiquewhite;
+        }
+        h1{
+            text-align: center;
+            color: white;
+        }
+        head{
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <h2>Signup-Form</h2>
+    <form id="signup">
+        <label id="labEmail">Email</label></br>
+        <input type="email" id="Email" placeholder="Enter your email"></input></br></br>
+        <span id="emailalert"></span>
+        <label id="curLabel">Current Password</label></br>
+        <input type="Password" id="currentPassword" required minlength="7" placeholder="Enter your Password"></input></br></br>
+        <span id="currentPassAlert"></span></br>
+
+        <label id="conLabel">Confirm Password</label></br>
+        <input type="password" id="confirmPassword" placeholder="Enter your Confirm Password"></input></br></br>
+        <span id="confirmPassalert"></span></br>
+
+        <button id="sign-btn">Signup</button>
+    </form>
+</body>
+
+<script>
+    const form = document.getElementById("signup");
+    const email = document.getElementById("Email");
+    const currentPassword = document.getElementById("currentPassword");
+    const confirmPassword = document.getElementById("confirmPassword");
+
+    const emailalert = document.getElementById("emailalert");
+    const currentpasswordalert = document.getElementById("currentPassAlert");
+    const confirmPassalert = document.getElementById("confirmPassalert");
+
+    form.addEventListener("submit", function(event) {
+        emailalert.textContent = "";
+        currentpasswordalert.textContent = "";
+        confirmPassalert.textContent = "";
+
+        if (!email.validity.valid) {
+            if (email.validity.valueMissing) {
+                emailalert.textContent = "Email is required!";
+            } else if (email.validity.typeMismatch) {
+                emailalert.textContent = "Please enter a valid email address!";
+            }
+            event.preventDefault();
+        }
+
+        if (!currentPassword.checkValidity()) {
+            if (currentPassword.validity.valueMissing) {
+                currentpasswordalert.textContent = "Password is required!";
+            } else if (currentPassword.validity.tooShort) {
+                currentpasswordalert.textContent = "Password must be at least 7 characters long!";
+            }
+            event.preventDefault();
+        }
+
+        if (currentPassword.value !== confirmPassword.value) {
+            confirmPassalert.textContent = "Passwords do not match!";
+            event.preventDefault();
+        }
+    });
+
+    currentPassword.addEventListener("input", function() {
+        currentpasswordalert.textContent = "";
+        if (currentPassword.validity.tooShort) {
+            currentpasswordalert.textContent = `Password must be at least ${currentPassword.minLength} characters; you entered ${currentPassword.value.length}.`;
+        }
+    });
+
+    confirmPassword.addEventListener("input", function() {
+        confirmPassalert.textContent = "";
+        if (confirmPassword.value !== currentPassword.value) {
+            confirmPassalert.textContent = "Passwords do not match!";
+        }
+    });
+
+</script>
+</html>

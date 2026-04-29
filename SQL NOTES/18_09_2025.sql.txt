@@ -1,0 +1,68 @@
+CREATE TABLE student (
+	stud_id SERIAL PRIMARY KEY,
+	stud_name VARCHAR(50),
+	stud_email VARCHAR(100),
+	sqd_id INT
+);
+
+CREATE TABLE squad(
+	sqd_id INT PRIMARY KEY,
+	sqd_name VARCHAR(25),
+	sqd_qty INT 
+);
+ALTER TABLE student
+ADD CONSTRAINT student_sqd_fk FOREIGN KEY(sqd_id)
+REFERENCES squad (sqd_id);
+
+INSERT INTO student(stud_name,stud_email,sqd_id) VALUES
+('Alice Mary Suresh Kumar','alice@fssa.freshworks.com',3);
+
+INSERT INTO squad(sqd_id,sqd_name,sqd_qty) VALUES 
+	(1,'Apex',6),
+	(2,'ICONIC 5',5),
+	(3,'Mavericks',6),
+	(4,'Unitix Phantom',6),
+	(5,'U2C',5);
+
+INSERT INTO student (stud_id, stud_name, stud_email,sqd_id) VALUES
+	(1, 'Alice', 'alice.kumar@fssa.freshworks.com', 3),
+	(2, 'Anu Bramikha', 'anu.benjamin@fssa.freshworks.com', 1),
+	(3, 'Anuja Ganesh', 'anuja.bagavathiammal@fssa.freshworks.com', 5),
+	(4, 'Aswin Rajasekar', 'aswinrajasekar.durai@fssa.freshworks.com', 4),
+	(5, 'Azhagan', 'azhagan.natrajan@fssa.freshworks.com', 1),
+	(6, 'Balaji', 'balaji.esakkimuthu@fssa.freshworks.com', 5),
+	(7, 'Deepika', 'deepika.iyyappan@fssa.freshworks.com', 4),
+	(8, 'Dhanush Kumar', 'dhanush.mahalingam@fssa.freshworks.com', 2),
+	(9, 'Hariharan', 'hariharan.ravi@fssa.freshworks.com', 2),
+	(10, 'Irfana Nasrin', 'irfana.sathik@fssa.freshworks.com', 5),
+	(11, 'Kamalesh', 'kamalesh.elumalai@fssa.freshworks.com', 1),
+	(12, 'Mahesh', 'mahesh.mariappan@fssa.freshworks.com', 2),
+	(13, 'Mohamed Idrish', 'mohamed.abuthair@fssa.freshworks.com', 3),
+	(14, 'Mohammed Ibrahim', 'mohammed.asmathulla@fssa.freshworks.com', 2),
+	(15, 'Nandhini', 'nandhini.babu@fssa.freshworks.com', 5),
+	(16, 'Narayanan', 'narayanan.raghavan@fssa.freshworks.com', 4),
+	(17, 'Rajan', 'rajan.viyakulam@fssa.freshworks.com', 3),
+	(18, 'Rehana', 'rehana.s@fssa.freshworks.com', 2),
+	(19, 'Sabari', 'sabari.kumar@fssa.freshworks.com', 4),
+	(20, 'Saradhadevi', 'samurugaiya@fssa.freshworks.com', 1),
+	(21, 'Saravana Perumal', 'saravana.selvam@fssa.freshworks.com', 5),
+	(22, 'Savitha', 'savitha.eswaran@fssa.freshworks.com', 4),
+	(23, 'Shajan', 'shajan.bahavan@fssa.freshworks.com', 3),
+	(24, 'Siddhi Hanisah', 'siddhi.hanisah@fssa.freshworks.com', 1),
+	(25, 'Sriram', 'sriram.esakkimuthu@fssa.freshworks.com', 4),
+	(26, 'Thrisha', 'thrisha.srinivasan@fssa.freshworks.com', 3),
+	(27, 'Venkadesh', 'venkadesh.sakthivel@fssa.freshworks.com', 1),
+	(28, 'Yashika', 'yashika.hameed@fssa.freshworks.com', 3);
+DROP TABLE student;
+SELECT * FROM student;
+
+SELECT s.stud_name,s.sqd_id,sq.sqd_name
+FROM student s
+FULL OUTER JOIN squad sq
+ON s.sqd_id = sq.sqd_id
+-- WHERE sq.sqd_id=1;
+
+SELECT COUNT(stud_id) FROM student;
+
+
+

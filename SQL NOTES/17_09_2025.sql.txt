@@ -1,0 +1,35 @@
+-- CREATE DATABASE FSSA;
+CREATE TABLE student(
+	stu_id SERIAL,
+	stu_name VARCHAR(50)
+)
+CREATE TABLE entrollment(
+	ent_id SERIAL,
+	stu_id INT,
+	course VARCHAR(50)
+);
+-- INSERT INTO student (name) VALUES
+-- ('Alice'), ('Bob'), ('Charlie'), ('David');
+-- INSERT INTO enrollments (student_id, course) VALUES
+-- (1, 'Math'),
+-- (1, 'Science'),
+-- (2, 'English'),
+-- (4, 'History');
+
+INSERT INTO student (stu_name) VALUES
+('Alice'), ('Bob'), ('Charlie'), ('David');
+
+INSERT INTO entrollment (stu_id, course) VALUES
+(1, 'Math'),
+(1, 'Science'),
+(2, 'English'),
+(4, 'History');
+
+SELECT * FROM student;
+SELECT * FROM entrollment;
+
+SELECT s.stu_name , e.course
+FROM student s
+LEFT JOIN entrollment e
+ON s.stu_id = e.stu_id
+WHERE course IS NULL;

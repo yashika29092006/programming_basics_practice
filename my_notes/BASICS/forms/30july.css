@@ -1,0 +1,31 @@
+h2{
+    color:blue;
+    margin:10px 15px 10px 15px;
+    border-width: 5px solid white;
+    border-style:dashed;
+    padding:15px 10px 15px 10px;
+}
+header{
+    background-color:lightblue;
+    border-width:5px solid white;
+    border-style:ridge;
+    border-color:white;
+    padding: 11px 17px 11px 17px;
+}
+.gray-nav{
+    background-color:gray;
+}
+.yashika{
+    color:bisque;
+    border:1px solid black;
+
+}
+article > h2{
+    background-color: wheat;
+}
+.entire{
+    background-color:lightpink;
+}
+article > p{
+    color:black
+}

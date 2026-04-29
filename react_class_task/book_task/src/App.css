@@ -1,0 +1,154 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
+
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+/* .book-container {
+  background-color: white;
+  color: black;
+  height: 500px;
+  width: 200px;
+  border: 1px solid black;
+} */
+
+.book-container p {
+  padding: 40px;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+.image {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  border: 1px solid black;
+}
+
+.feature {
+  display: flex;
+  gap: 20px;
+  justify-content: end;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: end;
+
+}
+
+.wish {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+button {
+  background-color: white;
+  /* color: whit; */
+  border-color: red;
+  border-radius: 8px;
+  width: 90px;
+  height: 30px;
+  cursor: pointer;
+}
+
+/* home */
+header {
+  /* background-color and color are controlled by React theme state via inline style */
+  transition: background-color 0.3s ease, color 0.3s ease;
+  height: 60px;
+  /* fixed compact navbar height */
+}
+
+ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px;
+}
+
+ul>li {
+  list-style-type: none;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  color: wheat;
+  padding: 10px;
+}
+
+.outlet {
+  height: 100dvh;
+}
+
+/* theme */
+.images {
+  width: 28px;
+  height: 28px;
+}
+
+.theme-icon {
+  background-color: transparent !important;
+  border: none !important;
+  width: auto !important;
+  height: auto !important;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Error Handling Example</title>
+</head>
+<body>
+
+  <h1>Enter Your Age</h1>
+  <input type="text" id="ageInput">
+  <button onclick="checkUserAge()">Submit</button>
+  <p id="result"></p>
+
+  <script>
+    function checkUserAge() {
+      const ageInput = document.getElementById('ageInput').value;
+      const result = document.getElementById('result');
+
+      try {
+        const age = parseInt(ageInput);
+
+        // Custom validation
+        if (isNaN(age)) {
+          throw new Error("Please enter a valid number.");
+        }
+        if (age < 18) {
+          throw new Error("You must be at least 18 years old.");
+        }
+
+        result.textContent = "You are allowed to proceed.";
+      } catch (error) {
+        result.textContent = error.message;
+        console.error("Error:", error); // Log error to console
+      }
+    }
+  </script>
+
+</body>
+</html>

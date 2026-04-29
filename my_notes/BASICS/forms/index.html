@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>class task</title>
+  </head>
+  <body>
+    <form action="submit">
+      <h1>Form</h1>
+      <p>Display a form with input field and button.</p>
+      <br /><br />
+      <div>
+      <label for="userName">Username</label><br />
+      <input
+        id="userName"
+        type="text"
+        placeholder="shadcn"
+        name="userName"
+      /></div><br />
+    <div>
+      <label for="passWord">Password</label>
+      <br />
+      <input id="passWord" type="password" placeholder="Enter Your Password" name="passWord"/>
+    </div><br />
+    <div>
+        <label>Select Your Gender</label><br />
+        <input id="male" type="radio" name="gender" value="male"/>
+        <label for="male">Male</label>
+        <input id="female" type="radio" name="gender" value="female"/> 
+        <label for="female">Female</label>
+    </div><br/>
+    <div>
+        <label>Select yours choice</label><br />
+        <input id="breakFast" type="checkbox" name="breakFast" value="Breakfast"/>
+        <label for="breakFast">BreakFast</label><br />
+        
+        <input id="Lunch" type="checkbox" name="Lunch" value="Lunch" checked/>
+        <label for="Lunch">Lunch</label><br />
+        
+        <input id="Dinner" type="checkbox" name="Dinner" value="Dinner" disabled/>
+        <label for="Dinner">Dinner</label><br />
+    </div><br/>
+    <div>
+        <label for="cityName">Select your city</label><br />
+        <select id="cityName">
+            <option>----Select City----</option>
+            <option value="Turicorin">Tuticorin</option>
+            <option value="Tenkasi">Tenkasi</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Kanchipuram">Kanchipuram</option>
+            <option value="Namakkal">Namakkal</option>
+        </select>
+    </div><br />
+    <div>
+        <label for="starting_date">Select your date</label><br/>
+        <input id="starting_date" type="date" min="2025-07-29" max="2025-08-29"/>
+    </div></br>
+        <div>
+        <label for="starting_time">Select Time</label><br/>
+        <input id="starting_time" type="time"/>
+    </div><br/>
+    <div>
+        <label for="profile_picture">Upload your File</label><br/>
+        <input id="profile_picture" type="file" accept="image/*" />
+    </div>
+      <p>This is your public display name</p>
+      <button type="submit">Submit</button>
+    </form>
+ 
+  </body>
+</html>
